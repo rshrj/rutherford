@@ -1,0 +1,23 @@
+name: Physics question or discrepancy
+description: A number, plot or claim that looks wrong, or a question about the model
+labels: [physics]
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Which result?
+      description: The plot, readout, README claim or `npm run validate` line you're looking at.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What do you expect, and why?
+      description: An analytic result, a measurement or a reference (paper, textbook, table) is ideal.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings used
+      placeholder: Gold, 0.63 µm, emanation tube beam, energy loss on, importance sampling on, 100 million alphas

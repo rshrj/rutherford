@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .bg { fill: #ffffff; }
+    .orbit { stroke: #0b0b0b; }
+    .nucleus { fill: #e4291b; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0b0b0b; }
+      .orbit { stroke: #ffffff; }
+      .nucleus { fill: #ff4b35; }
+    }
+  </style>
+  <rect class="bg" width="32" height="32"/>
+  <path class="orbit" d="M2 24.5 H12 C21 24.5 25.5 21 25.5 16 C25.5 11 21 7.5 12 7.5 H2" fill="none" stroke-width="2.6"/>
+  <circle class="nucleus" cx="19.5" cy="16" r="3.6"/>
+</svg>

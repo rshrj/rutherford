@@ -1,0 +1,31 @@
+name: Bug report
+description: Something in the app or the scripts is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected to see instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Foil, thickness, beam, atom models and run size help a lot.
+      placeholder: |
+        1. Gold, 0.63 µm, RaC′ beam, Rutherford + Thomson, 10 million alphas
+        2. Press Run
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
+      placeholder: Chrome 140 on macOS 26
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or console output

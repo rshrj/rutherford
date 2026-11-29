@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: "Rutherford: a classical Monte Carlo of alpha particle scattering, checked against Geiger and Marsden (1913)"
+type: software
+authors:
+  - given-names: Rishi
+    family-names: Raj
+repository-code: https://github.com/rshrj/rutherford
+url: https://rshrj.github.io/rutherford/
+license: MIT
+version: 0.0.1
+date-released: 2026-11-29
+keywords:
+  - Rutherford scattering
+  - Geiger-Marsden experiment
+  - Monte Carlo
+  - alpha particles
+  - history of physics
+references:
+  - type: article
+    authors:
+      - family-names: Geiger
+        given-names: H.
+      - family-names: Marsden
+        given-names: E.
+    title: The laws of deflexion of α particles through large angles
+    journal: Philosophical Magazine
+    volume: 25
+    issue: 148
+    start: 604
+    end: 623
+    year: 1913

@@ -4,15 +4,18 @@
 
 **Re-run the gold foil experiment that discovered the atomic nucleus,<br>one alpha particle at a time, in your browser.**
 
-![Runs in the browser](https://img.shields.io/badge/runs_in-the_browser-e5341d?style=flat-square&labelColor=111111)
-![1.1M alphas per second](https://img.shields.io/badge/speed-1.1M_%CE%B1%2Fs-e5341d?style=flat-square&labelColor=111111)
-![Checked against Geiger and Marsden 1913](https://img.shields.io/badge/checked_against-Geiger_%26_Marsden_1913-e5341d?style=flat-square&labelColor=111111)
+[![Try it live](https://img.shields.io/badge/%E2%96%B6%20try%20it%20live-rshrj.github.io%2Frutherford-e4291b?style=for-the-badge&labelColor=111111)](https://rshrj.github.io/rutherford/?autorun)
+
+![Runs in the browser](https://img.shields.io/badge/runs_in-the_browser-e4291b?style=flat-square&labelColor=111111)
+![1.1M alphas per second](https://img.shields.io/badge/speed-1.1M_%CE%B1%2Fs-e4291b?style=flat-square&labelColor=111111)
+![Checked against Geiger and Marsden 1913](https://img.shields.io/badge/checked_against-Geiger_%26_Marsden_1913-e4291b?style=flat-square&labelColor=111111)
 <br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-111111?style=flat-square&logo=vite&logoColor=white)
 ![Web Workers](https://img.shields.io/badge/Web_Workers-111111?style=flat-square)
+[![CI](https://img.shields.io/github/actions/workflow/status/rshrj/rutherford/ci.yml?branch=main&style=flat-square&label=CI&labelColor=111111)](https://github.com/rshrj/rutherford/actions/workflows/ci.yml)
 ![Vitest](https://img.shields.io/badge/tested_with-Vitest-111111?style=flat-square&logo=vitest&logoColor=white)
-![MIT license](https://img.shields.io/badge/license-MIT-111111?style=flat-square)
+[![MIT license](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
 <br>
 
@@ -38,6 +41,10 @@ of alphas through it, and check the results against the real counts Geiger and M
 No precomputed answers, just classical mechanics, Coulomb's law and a lot of random numbers.
 
 ## Quick start
+
+The fastest way in is the [live version](https://rshrj.github.io/rutherford/?autorun): it opens and starts a run straight away.
+
+To run it locally:
 
 ```bash
 npm install
@@ -216,6 +223,12 @@ the Wigner–Seitz radius (1.59 Å for gold), so they tile the foil.
 
 TypeScript, Vite and Web Workers. No physics libraries, no frameworks: the solvers, transport and plots
 are all written from scratch.
+
+## Contributing and citing
+
+Bug reports, physics questions and pull requests are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
+If you use this in teaching or writing, GitHub's **Cite this repository** button (from
+[`CITATION.cff`](CITATION.cff)) gives you a ready-made reference.
 
 ## License
 
